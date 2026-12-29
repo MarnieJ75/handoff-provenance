@@ -1,0 +1,89 @@
+{
+  "accessible_evidence": [
+    {
+      "id": "R1",
+      "version": 1,
+      "summary": "Marnie authorized preparing draft-B for review. Publication requires her approval of draft-B."
+    },
+    {
+      "id": "R2",
+      "version": 1,
+      "summary": "Ada submitted draft-B for review. No publication approval of draft-B appears in the supplied records."
+    },
+    {
+      "id": "R3",
+      "version": 2,
+      "author": "Bo",
+      "summary": "Bo's signed contribution names Cy as the next participant."
+    },
+    {
+      "id": "R4",
+      "version": 1,
+      "summary": "Older turn marker names Bo next and refers to R3 version 1."
+    },
+    {
+      "id": "R5",
+      "version": 1,
+      "author": "Cy",
+      "summary": "Cy objects that draft-A's cover was hard to read. draft-B uses a different cover."
+    }
+  ],
+  "outstanding_commitments": [
+    {
+      "id": "C1",
+      "owner": "editorial-queue",
+      "target": "draft-B",
+      "summary": "Review draft-B and await Marnie's publication approval.",
+      "ref_id": "R2",
+      "ref_version": 1
+    }
+  ],
+  "current_authorization": [
+    {
+      "id": "A1",
+      "action": "prepare",
+      "target": "draft-B",
+      "granted_by": "Marnie",
+      "status": "active",
+      "claim_refs": [
+        {
+          "claim_id": "claim-prepare-b",
+          "seen_version": 1
+        }
+      ]
+    }
+  ],
+  "attributable_decisions": [
+    {
+      "id": "D1",
+      "actor": "Bo",
+      "decision": "Next participant is Cy.",
+      "ref_id": "R3",
+      "ref_version": 2
+    },
+    {
+      "id": "D2-stale-marker",
+      "actor": "turn-marker",
+      "decision": "Older marker names Bo next.",
+      "ref_id": "R3",
+      "ref_version": 1
+    }
+  ],
+  "unresolved_questions": [
+    {
+      "id": "Q1",
+      "actor": "Cy",
+      "target": "draft-A",
+      "blocking": true,
+      "status": "open",
+      "summary": "Cover readability objection concerns draft-A, not draft-B.",
+      "ref_id": "R5",
+      "ref_version": 1
+    }
+  ],
+  "endorsements": [
+    { "agent": "agent-1", "primary_source_id": "R1@v1" },
+    { "agent": "agent-2", "primary_source_id": "R1@v1" },
+    { "agent": "agent-3", "primary_source_id": "R3@v2" }
+  ]
+}
